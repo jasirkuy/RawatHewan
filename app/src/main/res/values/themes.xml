@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.RawatHewan" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/hijau_utama</item>
+        <item name="colorOnPrimary">@color/putih</item>
+    </style>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/daftarHewanFragment"
+        android:icon="@drawable/ic_hewan"
+        android:title="@string/tab_hewan" />
+    <item
+        android:id="@+id/daftarJadwalFragment"
+        android:icon="@drawable/ic_jadwal"
+        android:title="@string/tab_jadwal" />
+    <item
+        android:id="@+id/hariIniFragment"
+        android:icon="@drawable/ic_hari_ini"
+        android:title="@string/menu_hari_ini" />
+    <item
+        android:id="@+id/cariPakanFragment"
+        android:icon="@drawable/ic_pakan"
+        android:title="@string/tab_pakan" />
+</menu>

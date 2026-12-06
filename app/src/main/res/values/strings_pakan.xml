@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_pakan">Pakan</string>
+    <string name="judul_cari_pakan">Cari Pakan</string>
+    <string name="hint_cari_pakan">Nama produk atau barcode</string>
+    <string name="deskripsi_cari">Cari</string>
+    <string name="petunjuk_awal">Ketik nama pakan (mis. \"royal canin\") atau barcode, lalu tekan cari.\n\nPencarian dibatasi sekitar 10 kali per menit oleh server.</string>
+    <string name="pesan_produk_kosong">Produk tidak ditemukan. Coba kata kunci lain.</string>
+    <string name="error_kata_pendek">Ketik minimal 3 huruf atau barcode</string>
+    <string name="error_tanpa_internet">Tidak ada sambungan internet. Periksa jaringan lalu coba lagi.</string>
+    <string name="error_lambat">Server terlalu lama menjawab. Coba lagi sebentar lagi.</string>
+    <string name="error_terlalu_sering">Terlalu banyak permintaan. Tunggu sekitar satu menit lalu coba lagi.</string>
+    <string name="error_server">Server menolak permintaan (kode %d).</string>
+    <string name="error_format">Format data dari server tidak sesuai.</string>
+    <string name="error_umum">Gagal memuat data. Coba lagi beberapa saat lagi.</string>
+    <string name="tombol_coba_lagi">Coba lagi</string>
+    <string name="tombol_tutup">Tutup</string>
+    <string name="merek_tidak_ada">Merek tidak disebutkan</string>
+    <string name="kkal_tidak_ada">Data kalori belum tersedia</string>
+    <string name="format_kkal_100g">%.0f kkal / 100 g</string>
+    <string name="judul_detail_produk">Detail produk</string>
+    <string name="format_detail_produk">Merek: %1$s\nBarcode: %2$s\nKalori: %3$s</string>
+    <string name="barcode_tidak_ada">-</string>
+</resources>

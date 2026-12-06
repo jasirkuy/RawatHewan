@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="putih">#FFFFFFFF</color>
+    <color name="hijau_utama">#FF0F766E</color>
+    <color name="hijau_muda">#FFE0F2F1</color>
+    <color name="abu_latar">#FFF4F7F6</color>
+    <color name="abu_garis_tepi">#FFE1E7E5</color>
+    <color name="abu_teks">#FF5F6B68</color>
+    <color name="hitam_teks">#FF1A1A1A</color>
+    <color name="merah_error">#FFC62828</color>
+</resources>

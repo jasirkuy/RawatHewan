@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">RawatHewan</string>
+
+    <string name="judul_daftar_hewan">Hewan Peliharaan</string>
+    <string name="judul_tambah_hewan">Tambah Hewan</string>
+    <string name="judul_ubah_hewan">Ubah Data Hewan</string>
+
+    <string name="hint_cari">Cari nama hewan</string>
+    <string name="format_jumlah_hewan">%d hewan</string>
+    <string name="format_detail_hewan">%.1f kg • %s • %s</string>
+    <string name="steril">Steril</string>
+    <string name="belum_steril">Belum steril</string>
+
+    <string name="pesan_belum_ada_hewan">Belum ada hewan.\nKetuk tombol + untuk menambah.</string>
+    <string name="pesan_cari_kosong">Tidak ada hewan yang cocok dengan pencarian.</string>
+    <string name="pesan_hewan_dihapus">Data hewan dihapus</string>
+    <string name="pesan_tersimpan">Data tersimpan</string>
+    <string name="tombol_batal">Batal</string>
+
+    <string name="hint_nama">Nama hewan</string>
+    <string name="hint_jenis">Jenis hewan</string>
+    <string name="hint_berat">Berat badan (kg)</string>
+    <string name="hint_umur">Umur (bulan)</string>
+    <string name="label_steril">Sudah steril / kebiri</string>
+    <string name="tombol_simpan">Simpan</string>
+    <string name="tombol_simpan_perubahan">Simpan Perubahan</string>
+
+    <string name="error_nama">Nama minimal 2 karakter</string>
+    <string name="error_jenis">Pilih jenis hewan</string>
+    <string name="error_berat">Berat harus lebih dari 0 dan maksimal 100 kg</string>
+    <string name="error_umur">Umur 0–360 bulan</string>
+
+    <string-array name="daftar_jenis">
+        <item>Kucing</item>
+        <item>Anjing</item>
+    </string-array>
+
+    <string name="judul_detail_hewan">Detail Hewan</string>
+    <string name="judul_kebutuhan">Kebutuhan Kalori Harian</string>
+    <string name="label_rer">Energi istirahat (RER)</string>
+    <string name="label_faktor">Faktor aktivitas</string>
+    <string name="label_der">Kebutuhan harian (DER)</string>
+    <string name="format_kkal">%.0f kkal</string>
+    <string name="format_faktor">× %.1f</string>
+    <string name="format_berat">%.1f kg</string>
+    <string name="tombol_ubah">Ubah Data</string>
+    <string name="catatan_kalori">Perhitungan ini perkiraan untuk keperluan belajar. Untuk kondisi khusus (sakit, hamil, obesitas), konsultasikan ke dokter hewan.</string>
+
+    <string name="judul_pilih_pakan">Pilih Pakan</string>
+    <string name="tombol_cari_pakan">Cari di database pakan</string>
+    <string name="hint_kkal">Kalori pakan (kkal / 100 g)</string>
+    <string name="bantuan_kkal">Isi manual jika datanya tidak ada di database</string>
+    <string name="error_kkal">Kalori harus antara 1 dan 900 kkal per 100 g</string>
+    <string name="judul_saran">Saran porsi</string>
+    <string name="saran_belum_ada">Pilih hewan dan isi kalori pakan untuk melihat saran porsi.</string>
+    <string name="format_saran">Kebutuhan %1$s: %2$.0f kkal/hari\nTotal pakan: %3$s g/hari\nDibagi %4$d kali makan → %5$s g per jadwal</string>
+    <string name="tombol_pakai_saran">Pakai saran porsi</string>
+    <string name="pesan_kkal_manual">Data kalori produk ini belum tersedia. Isi kalori secara manual.</string>
+    <string name="judul_asupan">Pakan Terjadwal</string>
+    <string name="format_asupan">%1$.0f / %2$.0f kkal</string>
+    <string name="status_kurang">Kurang dari kebutuhan harian</string>
+    <string name="status_pas">Sesuai kebutuhan harian</string>
+    <string name="status_lebih">Melebihi kebutuhan harian</string>
+    <string name="asupan_belum_ada">Belum ada jadwal aktif untuk hewan ini.</string>
+    <string name="format_kkal_kosong">%d jadwal belum punya data kalori dan tidak ikut dihitung.</string>
+
+    <string name="judul_hari_ini">Hari Ini</string>
+    <string name="menu_hari_ini">Hari Ini</string>
+    <string name="sudah_diberi">Sudah</string>
+    <string name="format_ringkas">%1$d dari %2$d jadwal sudah diberi</string>
+    <string name="ringkas_kosong">Belum ada jadwal aktif</string>
+    <string name="ringkas_selesai">Semua jadwal hari ini sudah diberi</string>
+    <string name="kosong_hari_ini">Belum ada jadwal pakan yang aktif.\nTambahkan di tab Jadwal.</string>
+    <string name="format_pakan_porsi">%1$s g • %2$s</string>
+    <string name="saluran_nama">Pengingat pakan</string>
+    <string name="saluran_deskripsi">Pengingat saat jadwal pakan hewan tiba</string>
+    <string name="notif_judul">Waktunya makan: %1$s</string>
+    <string name="notif_aksi_sudah">Sudah diberi</string>
+
+    <string name="judul_riwayat">Riwayat 7 Hari</string>
+    <string name="tombol_riwayat">Lihat riwayat 7 hari</string>
+    <string name="kosong_riwayat">Belum ada pakan yang dicatat dalam 7 hari terakhir.</string>
+</resources>

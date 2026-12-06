@@ -1,0 +1,20 @@
+<resources>
+    <string name="tab_hewan">Hewan</string>
+    <string name="tab_jadwal">Jadwal</string>
+    <string name="judul_jadwal">Jadwal Pakan</string>
+    <string name="judul_tambah_jadwal">Tambah Jadwal</string>
+    <string name="judul_ubah_jadwal">Ubah Jadwal</string>
+    <string name="judul_pilih_jam">Pilih jam pakan</string>
+    <string name="hint_hewan">Pilih hewan</string>
+    <string name="hint_jam">Jam pakan</string>
+    <string name="hint_nama_pakan">Nama pakan</string>
+    <string name="hint_porsi">Porsi (gram)</string>
+    <string name="error_hewan">Pilih hewan dari daftar (tambah hewan dulu jika kosong)</string>
+    <string name="error_jam">Pilih jam pakan</string>
+    <string name="error_nama_pakan">Nama pakan minimal 2 karakter</string>
+    <string name="error_porsi">Porsi harus lebih dari 0 dan maksimal 2000 gram</string>
+    <string name="pesan_belum_ada_jadwal">Belum ada jadwal pakan.\nKetuk tombol + untuk menambah.</string>
+    <string name="pesan_jadwal_dihapus">Jadwal dihapus</string>
+    <string name="format_pakan">%1$s • %2$s g</string>
+    <string name="deskripsi_aktif">Aktifkan jadwal</string>
+</resources>

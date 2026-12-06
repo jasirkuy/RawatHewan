@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/daftarHewanFragment">
+
+    <fragment
+        android:id="@+id/daftarHewanFragment"
+        android:name="com.trpl.rawathewan.ui.hewan.DaftarHewanFragment"
+        android:label="@string/judul_daftar_hewan"
+        tools:layout="@layout/fragment_daftar_hewan">
+        <action
+            android:id="@+id/action_daftar_ke_form"
+            app:destination="@id/formHewanFragment" />
+        <action
+            android:id="@+id/action_daftar_ke_detail"
+            app:destination="@id/detailHewanFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailHewanFragment"
+        android:name="com.trpl.rawathewan.ui.hewan.DetailHewanFragment"
+        android:label="@string/judul_detail_hewan"
+        tools:layout="@layout/fragment_detail_hewan">
+        <argument
+            android:name="hewan"
+            app:argType="com.trpl.rawathewan.data.model.Hewan" />
+        <action
+            android:id="@+id/action_detail_ke_form"
+            app:destination="@id/formHewanFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/formHewanFragment"
+        android:name="com.trpl.rawathewan.ui.hewan.FormHewanFragment"
+        android:label="@string/judul_tambah_hewan"
+        tools:layout="@layout/fragment_form_hewan">
+        <argument
+            android:name="hewan"
+            android:defaultValue="@null"
+            app:argType="com.trpl.rawathewan.data.model.Hewan"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/daftarJadwalFragment"
+        android:name="com.trpl.rawathewan.ui.jadwal.DaftarJadwalFragment"
+        android:label="@string/judul_jadwal"
+        tools:layout="@layout/fragment_daftar_jadwal">
+        <action
+            android:id="@+id/action_jadwal_ke_form"
+            app:destination="@id/formJadwalFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/formJadwalFragment"
+        android:name="com.trpl.rawathewan.ui.jadwal.FormJadwalFragment"
+        android:label="@string/judul_tambah_jadwal"
+        tools:layout="@layout/fragment_form_jadwal">
+        <argument
+            android:name="jadwal"
+            android:defaultValue="@null"
+            app:argType="com.trpl.rawathewan.data.model.JadwalPakan"
+            app:nullable="true" />
+        <action
+            android:id="@+id/action_form_ke_pilih_pakan"
+            app:destination="@id/pilihPakanFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/hariIniFragment"
+        android:name="com.trpl.rawathewan.ui.harini.HariIniFragment"
+        android:label="@string/judul_hari_ini"
+        tools:layout="@layout/fragment_hari_ini">
+        <action
+            android:id="@+id/action_hari_ini_ke_riwayat"
+            app:destination="@id/riwayatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/riwayatFragment"
+        android:name="com.trpl.rawathewan.ui.harini.RiwayatFragment"
+        android:label="@string/judul_riwayat"
+        tools:layout="@layout/fragment_riwayat" />
+
+    <fragment
+        android:id="@+id/cariPakanFragment"
+        android:name="com.trpl.rawathewan.ui.pakan.CariPakanFragment"
+        android:label="@string/judul_cari_pakan"
+        tools:layout="@layout/fragment_cari_pakan" />
+
+    <fragment
+        android:id="@+id/pilihPakanFragment"
+        android:name="com.trpl.rawathewan.ui.pakan.CariPakanFragment"
+        android:label="@string/judul_pilih_pakan"
+        tools:layout="@layout/fragment_cari_pakan" />
+</navigation>
