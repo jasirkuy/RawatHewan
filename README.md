@@ -21,16 +21,6 @@ Tugas Akhir mata kuliah **Pemrograman Perangkat Bergerak**, Teknologi Rekayasa P
 | **Pengingat** | Notifikasi pada jam makan dengan tombol *Sudah diberi* |
 | **Riwayat 7 hari** | Catatan pakan yang sudah diberikan |
 
-## 📸 Tampilan
-
-| Daftar Hewan | Detail Hewan | Jadwal |
-|---|---|---|
-| ![](screenshots/daftar_hewan.png) | ![](screenshots/detail_hewan.png) | ![](screenshots/jadwal.png) |
-
-| Hari Ini | Cari Pakan | Notifikasi |
-|---|---|---|
-| ![](screenshots/hari_ini.png) | ![](screenshots/cari_pakan.png) | ![](screenshots/notifikasi.png) |
-
 ## 🧱 Teknologi
 
 - **Bahasa:** Kotlin
