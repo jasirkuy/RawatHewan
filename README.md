@@ -127,7 +127,7 @@ Porsi per kali = gram per hari ÷ jumlah jadwal aktif
 
 1. Clone repository ini.
    ```bash
-   git clone [isi URL repository]
+   git clone [https://github.com/jasirkuy/RawatHewan.git]
    ```
 2. Buka folder project dengan **Android Studio** (versi terbaru yang mendukung AGP 9.4).
 3. Tunggu **Gradle Sync** selesai. Pastikan `gradle.properties` berisi:
@@ -156,7 +156,7 @@ Porsi per kali = gram per hari ÷ jumlah jadwal aktif
 **Muhammad Jasir N**
 NIM: H243600309
 Teknologi Rekayasa Perangkat Lunak (TRPL)
-[isi nama kampus]
+[Politeknik Pertanian Negeri Samarinda]
 
 ## 📄 Lisensi
 
