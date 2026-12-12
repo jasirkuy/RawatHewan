@@ -40,6 +40,7 @@ data class ProdukPakan(
 
 private const val KJ_PER_KKAL = 4.184
 private const val KKAL_MAKS_WAJAR = 900.0
+private const val KKAL_MIN_WAJAR = 20.0
 
 fun ProdukDto.keProdukPakan(): ProdukPakan? {
     val namaBersih = nama?.trim().orEmpty()
@@ -48,7 +49,7 @@ fun ProdukDto.keProdukPakan(): ProdukPakan? {
     val dariKkal = gizi?.kkal
     val dariKj = gizi?.energiKj?.let { it / KJ_PER_KKAL }
     val kkal = listOf(dariKkal, dariKj)
-        .firstOrNull { it != null && it > 0.0 && it <= KKAL_MAKS_WAJAR }
+        .firstOrNull { it != null && it in KKAL_MIN_WAJAR..KKAL_MAKS_WAJAR }
 
     return ProdukPakan(
         kode = kode.orEmpty(),

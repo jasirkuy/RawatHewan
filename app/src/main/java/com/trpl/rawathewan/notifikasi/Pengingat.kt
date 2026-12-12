@@ -45,11 +45,15 @@ object Pengingat {
 
     fun jadwalkan(konteks: Context, j: JadwalLengkap) {
         val am = konteks.getSystemService(AlarmManager::class.java) ?: return
-        am.setAndAllowWhileIdle(
-            AlarmManager.RTC_WAKEUP,
-            Waktu.waktuBerikut(j.jadwal.jam),
-            pendingAlarm(konteks, j.jadwal.id)
-        )
+        val waktu = Waktu.waktuBerikut(j.jadwal.jam)
+        val pi = pendingAlarm(konteks, j.jadwal.id)
+
+        try {
+            val info = AlarmManager.AlarmClockInfo(waktu, pendingBukaAplikasi(konteks, j.jadwal.id))
+            am.setAlarmClock(info, pi)
+        } catch (e: SecurityException) {
+            am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, waktu, pi)
+        }
     }
 
     fun batalkan(konteks: Context, jadwalId: Long) {
